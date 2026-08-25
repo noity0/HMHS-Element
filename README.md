@@ -64,7 +64,7 @@ If you utilize this conceptual model or research framework in theoretical simula
 
 ```bibtex
 @article{shamim2026hmhs,
-  author = {Shamim, Hafiz Mohammed Huzaifa},
+  author = {Hafiz Mohammed Huzaifa shamim},
   title = {HMHS Element: Theoretical Synthesis and pH Evaluation Framework},
   year = {2026},
   publisher = {GitHub},
