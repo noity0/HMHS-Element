@@ -1,8 +1,10 @@
-cff-version: 1.2.0
-message: "If you use this work, please cite it as below."
-title: "HMHS Element Framework"
-authors:
-  - family-names: "Shamim"
-    given-names: "Hafiz Mohammed Huzaifa"
-version: "1.0.1"
-date-released: 2026-08-25
+cff-version: 1.2.0 
+message: "If you use this software, please cite it as below." 
+type: dataset 
+title: "HMHS Element: Theoretical Synthesis and pH Evaluation Framework" 
+authors: 
+  - family-names: Shamim 
+    given-names: "Hafiz Mohammed Huzaifa" 
+version: "1.0.0" 
+date-released: 2026-08-25 
+url: "https://github.com/noity0/HMHS-Element" 
