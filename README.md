@@ -22,12 +22,52 @@ The **HMHS Element Framework** presents a conceptual chemical synthesis pathway 
 
 ## Process Workflow & Reaction Stages
 
-```mermaid
-graph TD
-    A["Precursor Coupling: O2 + H2O + N2"] --> B["Bond Formation: N-O & NO-H2O"]
-    B --> C["Sodium Vapor Integration: Na Gas"]
-    C --> D["Primary pH Evaluation: pH = 7.34"]
-    D --> E["Lithium Vapor Integration: Li Gas"]
-    E --> F["Secondary pH Evaluation: pH = 4.34"]
-    F --> G["Differential Logarithmic pH Balancing"]
-    G --> H["Target Compound Formulation: NLiNa(H)4(O)2"]
+1. **Precursor Coupling:** O2 + H2O + N2 (Atmospheric phase mixing in high-pressure reactor)
+2. **Bond Formation:** N-O and NO-H2O (Matrix structures via dipolar interaction)
+3. **Sodium Vapor Integration:** Na Gas (Ionic precursor lattice bonding)
+4. **Primary pH Evaluation:** pH = 7.34 (Slightly alkaline intermediate state)
+5. **Lithium Vapor Integration:** Li Gas (Continuous thermal regulation phase)
+6. **Secondary pH Evaluation:** pH = 4.34 (Acidic transition via hydrogen ion dissociation)
+7. **Differential Logarithmic pH Balancing:** Logarithmic feedback algorithm stabilization
+8. **Target Compound Formulation:** NLiNa(H)4(O)2 (Finalized multi-alkali oxide-hydrate complex)
+
+---
+
+## Detailed Reaction Mechanism
+
+* **Precursor Coupling (O2 + H2O + N2):** Initiates controlled atmospheric phase mixing in a high-pressure reactor environment.
+* **Bond Formation (N-O and NO-H2O):** Synthesis of intermediate nitrogen-oxygen matrix structures via dipolar interaction.
+* **Sodium Vapor Integration (Na Gas):** Introduction of high-temperature metallic sodium gas to trigger ionic precursor lattice bonding.
+* **Primary pH Evaluation (pH = 7.34):** Initial equilibrium monitoring indicating slightly alkaline aqueous phase intermediate state.
+* **Lithium Vapor Integration (Li Gas):** Injection of reactive lithium gas phase under continuous thermal regulation.
+* **Secondary pH Evaluation (pH = 4.34):** Transition to acidic secondary intermediate phase through rapid hydrogen ion dissociation.
+* **Differential Logarithmic pH Balancing:** Application of logarithmic feedback algorithms to stabilize free hydrogen activity.
+* **Target Compound Formulation (NLiNa(H)4(O)2):** Precipitation and molecular isolation of the finalized multi-alkali oxide-hydrate complex.
+
+---
+
+## Theoretical pH Scaling & Mathematics
+
+The differential pH scaling within the framework relies on hydrogen ion concentration shifts between primary and secondary phases:
+
+$$\Delta \text{pH} = \text{pH}_{\text{primary}} - \text{pH}_{\text{secondary}} = 7.34 - 4.34 = 3.00$$
+
+$$\frac{[\text{H}^+]_{\text{secondary}}}{[\text{H}^+]_{\text{primary}}} = 10^{\Delta \text{pH}} = 10^{3.00} = 1000$$
+
+This establishes a 1000x increase in hydrogen ion activity during the transition between alkali vapor introduction phases.
+
+---
+
+## Citation & Academic Metadata
+
+If you utilize this conceptual model or research framework in theoretical simulations, please cite:
+
+```bibtex
+@article{shamim2026hmhs,
+  author = {Shamim, Hafiz Mohammed Huzaifa},
+  title = {HMHS Element: Theoretical Synthesis and pH Evaluation Framework},
+  year = {2026},
+  publisher = {GitHub},
+  journal = {GitHub Repository},
+  howpublished = {\url{[https://github.com/noity0/HMHS-Element](https://github.com/noity0/HMHS-Element)}}
+}
