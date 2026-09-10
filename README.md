@@ -1,93 +1,161 @@
-# HMHS Element: Theoretical Synthesis & Algorithmic pH Evaluation Framework
+# HMHS Compound — NLiNa(H)4(O)2
 
+**Project:** HMHS Compound Framework  
 **Author:** Hafiz Mohammed Huzaifa Shamim (HMHS)  
-**Category:** Theoretical Chemistry / Chemical Reaction Engineering  
-**Target Compound:** NLiNa(H)4(O)2  
-**Live Interactive Lab:** [hmhselement.edgeone.dev](https://hmhselement.edgeone.dev)  
+**Classification:** Theoretical / Computational Chemistry  
+**Proposed compound:** `NLiNa(H)4(O)2`  
+**Status:** Hypothetical — not experimentally confirmed  
+**Interactive Lab:** [hmhselement.edgeone.dev](https://hmhselement.edgeone.dev)
 
 ---
 
-## Overview & Abstract
+## 1. What is HMHS Compound?
 
-The **HMHS Element Framework** presents a conceptual chemical synthesis pathway and logarithmic pH scaling algorithm designed for complex multi-element gas-phase reactions. This model explores controlled precursor coupling of atmospheric gases with alkali metal vapors (Sodium and Lithium) under precise thermodynamic parameters to achieve differential pH equilibrium and structural formulation.
+**HMHS Compound** is a proposed theoretical multi-element compound model containing **nitrogen (N), lithium (Li), sodium (Na), hydrogen (H), and oxygen (O)**.
 
----
+The proposed formula is:
 
-## Target Compound Specifications
+```text
+NLiNa(H)4(O)2
+```
 
-* **Formula:** `NLiNa(H)4(O)2`
-* **Constituent Elements:** Nitrogen (N), Lithium (Li), Sodium (Na), Hydrogen (H), Oxygen (O)
-* **Precursor Inputs:** Oxygen (O2), Hydrogen (H2O), Nitrogen (N2), Sodium Vapor (Na), Lithium Vapor (Li)
+The project should be understood as a **hypothesis and computational chemistry framework**, not as a newly discovered chemical element or a scientifically established compound.
 
----
-
-## Process Workflow & Reaction Stages
-
-1. **Precursor Coupling:** O2 + H2O + N2 (Atmospheric phase mixing in high-pressure reactor)
-2. **Bond Formation:** N-O and NO-H2O (Matrix structures via dipolar interaction)
-3. **Sodium Vapor Integration:** Na Gas (Ionic precursor lattice bonding)
-4. **Primary pH Evaluation:** pH = 7.34 (Slightly alkaline intermediate state)
-5. **Lithium Vapor Integration:** Li Gas (Continuous thermal regulation phase)
-6. **Secondary pH Evaluation:** pH = 4.34 (Acidic transition via hydrogen ion dissociation)
-7. **Dynamic Element & pH Balancing:** Custom element or buffer injection to target desired ionic equilibrium
-8. **Target Compound Formulation:** NLiNa(H)4(O)2 (Finalized multi-alkali oxide-hydrate complex)
+> **Important scientific status:** The formula, structure, reaction pathway, and claimed pH states are proposed by the HMHS framework and have not been established as an experimentally synthesized or independently characterized compound. This repository does not provide an experimental synthesis procedure.
 
 ---
 
-## Detailed Reaction Mechanism
+## 2. Element vs Compound
 
-* **Precursor Coupling (O2 + H2O + N2):** Initiates controlled atmospheric phase mixing in a high-pressure reactor environment.
-* **Bond Formation (N-O and NO-H2O):** Synthesis of intermediate nitrogen-oxygen matrix structures via dipolar interaction.
-* **Sodium Vapor Integration (Na Gas):** Introduction of high-temperature metallic sodium gas to trigger ionic precursor lattice bonding.
-* **Primary pH Evaluation (pH = 7.34):** Initial equilibrium monitoring indicating slightly alkaline aqueous phase intermediate state.
-* **Lithium Vapor Integration (Li Gas):** Injection of reactive lithium gas phase under continuous thermal regulation.
-* **Secondary pH Evaluation (pH = 4.34):** Transition to acidic secondary intermediate phase through rapid hydrogen ion dissociation.
-* **Dynamic Element & pH Balancing:** Allows the injection of configurable stabilizing elements or buffer components to adjust free ionic activity.
-* **Target Compound Formulation (NLiNa(H)4(O)2):** Final logarithmic equilibrium lock and molecular precipitation of the standardized multi-alkali oxide-hydrate complex.
+HMHS is best described as a **proposed compound**, not a new chemical element.
 
----
+A chemical element is defined by its atomic number and consists of one type of atom. The HMHS formula contains five already-known elements:
 
-## Theoretical pH Scaling & Mathematics
+| Element | Symbol | Role in proposed formula |
+|---|---|---|
+| Nitrogen | N | Core constituent |
+| Lithium | Li | Alkali-metal constituent |
+| Sodium | Na | Alkali-metal constituent |
+| Hydrogen | H | Hydrogen constituent |
+| Oxygen | O | Oxygen constituent |
 
-The differential pH scaling within the framework relies on hydrogen ion concentration shifts between primary and secondary phases:
-
-$$\Delta \text{pH} = \text{pH}_{\text{primary}} - \text{pH}_{\text{secondary}} = 7.34 - 4.34 = 3.00$$
-
-$$\frac{[\text{H}^+]_{\text{secondary}}}{[\text{H}^+]_{\text{primary}}} = 10^{\Delta \text{pH}} = 10^{3.00} = 1000$$
-
-This establishes a 1000x increase in hydrogen ion activity during the transition between alkali vapor introduction phases.
+Therefore, `NLiNa(H)4(O)2` represents a **multi-element composition** rather than a new entry on the periodic table.
 
 ---
 
-## Unique Benefits of the HMHS Element Framework
+## 3. Proposed Compound Identity
 
-* **Precise Multi-Alkali Synergy:** Enables the simultaneous and controlled integration of reactive alkali vapors (Sodium and Lithium) into a stable oxide-hydrate matrix (`NLiNa(H)4(O)2`).
-* **Algorithmic pH Feedback Control:** Utilizes a structured logarithmic scale ($\Delta\text{pH} = 3.00$) to safely monitor and predict the 1000x shift in hydrogen ion activity during intermediate phase transitions.
-* **Dynamic Element Injection & Balancing:** Empowers users and simulations to introduce custom elements or buffers dynamically to align free ionic activity with target formulations.
-* **Step-by-Step Reaction Predictability:** Breaks down complex gas-phase atmospheric coupling into distinct, sequential checkpoints, significantly reducing unpredictable side reactions and energy loss.
-* **Standardized Theoretical Framework:** Provides a fully documented, citation-ready research model that bridges theoretical chemistry with computational reaction engineering for rapid academic simulation.
+**Short name:** HMHS Compound  
+**Formula:** `NLiNa(H)4(O)2`  
+**Formula atom count:** 1 N + 1 Li + 1 Na + 4 H + 2 O = **9 atoms per formula unit**  
+**Element count:** 5 distinct elements
 
----
+### Proposed research question
 
-## Gains & Practical Value Realized from HMHS Element
+> Can a chemically consistent molecular, ionic, or extended-solid-state structure corresponding to `NLiNa(H)4(O)2` exist under physically realistic conditions?
 
-> * **Accelerated Research Prototyping:** Eliminates ambiguity in multi-element gas reactions by providing a predefined algorithmic roadmap.
-> * **Enhanced Computational Integration:** Seamlessly maps to web-based simulation tools, allowing instant testing of custom elements and pH states via the [Interactive Lab](https://hmhselement.edgeone.dev).
-> * **Optimized Resource Management:** Minimizes reagent waste and thermal volatility through sequential, checkpoint-driven phase evaluations.
-> * **Cross-Disciplinary Versatility:** Serves as a strong foundation for education, computational chemistry modeling, and UI/UX product design in scientific applications.
+This is the central question that future computational or experimental work would need to answer.
 
 ---
 
-## Citation & Academic Metadata
+## 4. HMHS Theoretical Workflow
 
-If you utilize this conceptual model or research framework in theoretical simulations, please cite:
+The original HMHS concept is represented as a **modeling workflow**, rather than a verified laboratory synthesis:
+
+1. **Precursor model** — represent N, H, and O using suitable computational species.
+2. **N–O interaction model** — investigate possible nitrogen–oxygen bonding arrangements computationally.
+3. **Alkali-metal incorporation model** — evaluate possible Li/Na coordination or ionic interactions.
+4. **Intermediate pH model** — use pH values as an aqueous-model parameter where applicable.
+5. **Hydrogen/oxygen balance check** — test whether the proposed composition and charge state are chemically consistent.
+6. **Structure search** — generate and compare candidate molecular or solid-state structures.
+7. **Stability analysis** — calculate relative energies, decomposition pathways, and thermodynamic feasibility.
+8. **Target composition** — evaluate `NLiNa(H)4(O)2` as a hypothesis rather than assuming that the formula proves a compound exists.
+
+No operational procedure for producing reactive alkali-metal vapors is provided by this project.
+
+---
+
+## 5. pH Model
+
+The original framework proposes two illustrative pH states:
+
+```text
+Primary pH   = 7.34
+Secondary pH = 4.34
+```
+
+The difference is:
+
+$$
+\Delta pH = 7.34 - 4.34 = 3.00
+$$
+
+For an aqueous system, a three-unit pH difference corresponds to a factor of:
+
+$$
+10^{3.00}=1000
+$$
+
+in hydrogen-ion activity/concentration **under the simplified assumptions of the pH model**.
+
+This mathematical relationship does **not** by itself demonstrate that the proposed compound forms or that the two pH states are caused by Li/Na incorporation.
+
+---
+
+## 6. What Would Prove It Is a Real Compound?
+
+A future claim of a genuinely new compound would require substantially more evidence, such as:
+
+- A chemically valid structural formula and bonding/charge assignment.
+- Mass balance and charge balance.
+- Computational stability and predicted decomposition pathways.
+- Spectroscopic or structural characterization.
+- Reproducible experimental preparation by qualified researchers.
+- Independent verification of the material's composition and structure.
+- Clear distinction between the proposed compound and known Li/Na/N/H/O compounds.
+
+Until such evidence exists, HMHS Compound remains a **theoretical proposal**.
+
+---
+
+## 7. Recommended Computational Research
+
+The safest and most scientifically useful next stage is computational validation. The project can investigate:
+
+- Candidate molecular geometries.
+- Formal oxidation states and charge distributions.
+- Bond-order and coordination hypotheses.
+- Density-functional-theory (DFT) calculations.
+- Relative formation energies.
+- Vibrational-frequency predictions.
+- Simulated spectra.
+- Possible decomposition products.
+- Aqueous pH modeling separately from gas/solid-state structure modeling.
+
+These simulations can test whether `NLiNa(H)4(O)2` is chemically plausible without treating the proposed synthesis pathway as established fact.
+
+---
+
+## 8. Research Position
+
+**HMHS Compound is a hypothesis-driven computational chemistry project.** Its goal is to turn an original idea into a testable scientific model with explicit assumptions, mathematical checks, structural predictions, and eventually independent validation.
+
+The project deliberately separates:
+
+**Idea → Mathematical model → Computational prediction → Experimental validation**
+
+A successful computational result would be evidence for plausibility, not proof of experimental existence.
+
+---
+
+## Citation
 
 ```bibtex
-@article{shamim2026hmhs,
-  author = {Hafiz Mohammed Huzaifa Shamim},
-  title = {HMHS Element: Theoretical Synthesis and pH Evaluation Framework},
-  year = {2026},
-  publisher = {GitHub},
-  journal = {GitHub Repository},
-  howpublished = {\url{[https://github.com/noity0/HMHS-Element](https://github.com/noity0/HMHS-Element)}}
+@misc{shamim2026hmhscompound,
+  author       = {Hafiz Mohammed Huzaifa Shamim},
+  title        = {HMHS Compound: Theoretical Framework for NLiNa(H)4(O)2},
+  year         = {2026},
+  publisher    = {GitHub},
+  howpublished = {GitHub repository}
 }
+```
