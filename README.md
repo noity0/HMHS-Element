@@ -1,66 +1,33 @@
-# 🧪 HMHS Element — Theoretical Chemistry & Mathematical Framework
+# HMHS Element — A Theoretical Chemistry & Mathematical Research Concept
 
-> A hypothesis-driven chemistry concept combining symbolic chemistry, mathematical pH modeling, and computational investigation.
+[![GitHub stars](https://img.shields.io/github/stars/noity0/HMHS-Element?style=flat-square)](https://github.com/noity0/HMHS-Element/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/noity0/HMHS-Element?style=flat-square)](https://github.com/noity0/HMHS-Element/issues)
+[![Last commit](https://img.shields.io/github/last-commit/noity0/HMHS-Element?style=flat-square)](https://github.com/noity0/HMHS-Element/commits/main)
 
-[![Status: Hypothetical](https://img.shields.io/badge/status-hypothetical-orange.svg)](#-scientific-status) [![Framework](https://img.shields.io/badge/framework-mathematical%20chemistry-blue.svg)](#-mathematical-model) [![Interactive Lab](https://img.shields.io/badge/interactive-lab-visit-green.svg)](https://hmhselement.edgeone.dev)
+> An exploratory research notebook for symbolic chemistry notation, a custom pH calculation rule, and computational validation ideas.
 
+**Project:** HMHS Element  
 **Author:** Hafiz Mohammed Huzaifa Shamim (HMHS)  
-**Classification:** Theoretical / Mathematical Chemistry Concept  
-**Proposed composition:** `NLiNa(H)4(O)2`  
-**Scientific status:** Hypothetical; not experimentally confirmed  
-**Interactive Lab:** https://hmhselement.edgeone.dev
+**Research status:** Hypothetical concept — not experimentally verified  
+**Interactive project page:** [hmhselement.edgeone.dev](https://hmhselement.edgeone.dev)
 
-## 🌟 Overview
+## Overview
 
-HMHS Element documents a personal theoretical framework that combines symbolic chemistry notation with a custom mathematical pH model. The project is intended as a computational/research concept that can be tested, criticized, and improved.
+HMHS Element records a personal theoretical framework built around a proposed symbolic composition, illustrative pH values, and a custom mathematical rule. The repository is intended for transparent discussion, mathematical review, and future computational investigation.
 
-**Important:** HMHS Element is the project's name for a theoretical result. `NLiNa(H)4(O)2` is a proposed composition containing known elements; this repository does **not** claim discovery of a new periodic-table element or experimentally verified compound.
+The proposed notation is `NLiNa(H)4(O)2`. It contains symbols for known chemical elements. The project does **not** claim discovery of a new periodic-table element, a verified compound, or a validated synthesis route.
 
-## 🔬 Mathematical Model
+## What is documented
 
-### 1. Starting inputs
+- A symbolic model using nitrogen, oxygen, water, hydrogen, sodium, and lithium notation.
+- An illustrative pair of pH inputs: 7.34 and 4.34.
+- The HMHS-defined arithmetic rule that produces a target value of 6.
+- A proposed composition and an elemental count.
+- A research roadmap for formula checking, charge balance, computational chemistry, and independent review.
 
-```text
-O2 + H2O + N2
-```
+## Mathematical model
 
-### 2. Symbolic N–O / water stage
-
-```text
-N + O → N–O
-N–O + H2O → NO–H2O
-```
-
-These are symbolic transformations in the model, not experimentally validated or balanced reaction equations.
-
-### 3. Sodium stage
-
-The framework introduces `Na` symbolically. The original concept refers to a gas state; this repository deliberately avoids operational instructions for producing or handling reactive sodium vapor.
-
-```text
-N/O/H2O intermediate + Na → sodium-containing intermediate
-```
-
-### 4. Hydrogen + first pH assumption
-
-```text
-Intermediate + H2 → HMHS state
-Primary pH = 7.34
-```
-
-`7.34` is an illustrative model input, not an experimental measurement.
-
-### 5. Additional element
-
-The example model adds lithium:
-
-```text
-NO2Na(H)4 + Li → NLiNa(H)4(O)2
-```
-
-This notation is a hypothesis requiring chemical validation. No procedure for producing lithium vapor is provided.
-
-### 6. Second pH assumption
+The example inputs are:
 
 ```text
 Primary pH   = 7.34
@@ -68,11 +35,7 @@ Secondary pH = 4.34
 Difference   = 3.00
 ```
 
-Under simplified aqueous assumptions, a 3-unit pH difference corresponds to a factor of 1000 in hydrogen-ion concentration/activity. This mathematical observation does not establish the identity or stability of the proposed composition.
-
-## 🧮 HMHS Custom pH Rule
-
-The project's custom calculation is documented explicitly:
+The project's custom arithmetic is:
 
 ```text
 7.34 × 2 = 14.68
@@ -80,78 +43,72 @@ The project's custom calculation is documented explicitly:
 14.68 − 8.68 = 6.00
 ```
 
-The framework therefore defines:
+The value 6 is an **HMHS-defined result**, not a standard pH equation or an established chemical law. A three-unit pH difference corresponds to a factor of 1,000 in hydrogen-ion activity under the usual simplified interpretation; that mathematical relationship does not validate the proposed composition.
 
-```text
-HMHS target value = 6
-```
-
-This is an **HMHS-defined mathematical rule**, not a standard chemistry or pH equation.
-
-## 🧬 Proposed Composition
+## Proposed symbolic composition
 
 ```text
 NLiNa(H)4(O)2
 ```
 
-Composition by element:
+| Symbol | Element | Count |
+| --- | --- | ---: |
+| N | Nitrogen | 1 |
+| Li | Lithium | 1 |
+| Na | Sodium | 1 |
+| H | Hydrogen | 4 |
+| O | Oxygen | 2 |
+| **Total** | | **9 atoms** |
 
-- N — nitrogen ×1
-- Li — lithium ×1
-- Na — sodium ×1
-- H — hydrogen ×4
-- O — oxygen ×2
+This formula is a hypothesis for analysis, not evidence that a stable material with this composition exists.
 
-Total atoms in the written formula: **9**.
+## Research roadmap
 
-## 🧪 Computational Research Direction
+The next meaningful steps are computational and independently reviewable:
 
-The safest next stage is computational validation rather than assuming the symbolic pathway is chemically correct:
+1. Check formula notation, valence assumptions, and charge balance.
+2. Determine whether plausible structures can be proposed.
+3. Use established computational-chemistry methods to investigate candidate structures.
+4. Examine predicted stability and possible decomposition pathways.
+5. Compare predicted properties with accepted chemical theory and published literature.
+6. Keep the custom arithmetic rule separate from experimentally defined pH calculations.
 
-1. Formula and charge-balance analysis
-2. Candidate structure generation
-3. Electronic-structure calculations
-4. Stability and decomposition analysis
-5. Spectral prediction
-6. Explicit aqueous-system pH modeling
-7. Deterministic implementation of the HMHS mathematical rule
+No experimental synthesis or handling procedure is provided or implied.
 
-```text
-Idea → Symbolic Model → Algorithm → Computational Chemistry → Predictions → Validation
+## Scientific limitations
+
+This repository does not establish that the proposed composition is stable, that the symbolic transformations represent balanced reactions, that the example pH values arise from the proposed material, or that the concept has been experimentally demonstrated. Treat every proposed result as a hypothesis until independently validated.
+
+## Getting started
+
+This repository is primarily a research/documentation project. No software installation is required to read the model. Clone it with:
+
+```bash
+git clone https://github.com/noity0/HMHS-Element.git
+cd HMHS-Element
 ```
 
-## 🛡️ Scientific Status
+Open this README and review the repository files. If computational tools or source code are added in a future revision, their exact setup instructions should be documented alongside them.
 
-This repository is a documentation and research sandbox. It does **not** establish that:
+## Contributing and discussion
 
-- `NLiNa(H)4(O)2` is a stable compound;
-- the symbolic transformations are balanced reactions;
-- the chosen pH values arise from the proposed composition;
-- the result is a new chemical element; or
-- the proposed material can be safely synthesized.
+Constructive scientific criticism, mathematical corrections, reproducible computational work, and clear references are welcome. When opening an issue, distinguish established chemistry from assumptions introduced by this project.
 
-Independent review and reproducible computational tests are encouraged.
+- [Open an issue](https://github.com/noity0/HMHS-Element/issues)
+- [Browse the source](https://github.com/noity0/HMHS-Element)
 
-## 🔎 Discoverability
-
-Relevant topics/search terms:
-
-`hmhs-element` `theoretical-chemistry` `mathematical-chemistry` `computational-chemistry` `pH-model` `chemical-hypothesis` `scientific-computing` `chemistry-simulation` `NLiNaH4O2` `open-science` `research-project` `hmhs`
-
-If you find the project interesting, **⭐ star the repository**, discuss the mathematics, open a constructive issue, or contribute computational validation. Please keep engagement genuine—artificial stars, views, or spam do not help scientific credibility.
-
-## 👤 Author
-
-**Hafiz Mohammed Huzaifa Shamim (HMHS)**
-
-## 📖 Citation
+## Citation
 
 ```bibtex
 @misc{shamim2026hmhselement,
   author       = {Hafiz Mohammed Huzaifa Shamim},
-  title        = {HMHS Element: Theoretical and Mathematical Framework for NLiNa(H)4(O)2},
+  title        = {HMHS Element: A Theoretical Chemistry and Mathematical Research Concept},
   year         = {2026},
-  publisher    = {GitHub},
-  howpublished = {GitHub repository}
+  howpublished = {GitHub repository},
+  url          = {https://github.com/noity0/HMHS-Element}
 }
 ```
+
+## Keywords
+
+Theoretical chemistry, mathematical chemistry, computational chemistry, pH modeling, chemical notation, scientific computing, research hypothesis, HMHS Element.
